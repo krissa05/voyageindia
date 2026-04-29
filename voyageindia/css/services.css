@@ -1,0 +1,106 @@
+/* =============================================
+   VoyageIndia — Services Page Styles
+   ============================================= */
+
+.services-full { padding-top: 100px; }
+
+.service-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  padding: 80px 0;
+  border-bottom: 1px solid rgba(201,168,76,0.08);
+}
+.service-row:last-child { border-bottom: none; }
+
+.service-row-reverse {
+  grid-template-columns: 80px 1fr 1fr;
+}
+.service-row-reverse .service-row-img { order: -1; grid-column: 1; }
+.service-row-reverse .service-row-icon { grid-column: 2; }
+.service-row-reverse .service-row-body { grid-column: 3; }
+
+/* Restore for reverse */
+.service-row-reverse {
+  grid-template-areas: "img icon body";
+  grid-template-columns: 1fr 80px 1fr;
+}
+.service-row-reverse .service-row-img  { grid-area: img; }
+.service-row-reverse .service-row-icon { grid-area: icon; }
+.service-row-reverse .service-row-body { grid-area: body; }
+
+.service-row-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.service-row-icon svg {
+  width: 52px; height: 52px;
+  color: var(--gold);
+  stroke: var(--gold);
+}
+.service-num {
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: var(--gold-dim);
+  writing-mode: vertical-lr;
+}
+
+.service-row-body h2 { margin-bottom: 8px; }
+.service-row-body .body-lg { color: var(--softgrey); margin-top: 16px; }
+
+.service-features {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 24px;
+}
+.service-features li {
+  font-size: 13px;
+  color: var(--text-body);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.service-features li::before {
+  content: '✦';
+  color: var(--gold);
+  font-size: 9px;
+  flex-shrink: 0;
+}
+
+.service-row-img {
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 4/3;
+}
+.service-row-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-smooth);
+}
+.service-row:hover .service-row-img img { transform: scale(1.04); }
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .service-row,
+  .service-row-reverse {
+    grid-template-columns: 1fr;
+    grid-template-areas: none !important;
+  }
+  .service-row-reverse .service-row-img,
+  .service-row-reverse .service-row-icon,
+  .service-row-reverse .service-row-body {
+    grid-area: unset;
+    order: unset;
+  }
+  .service-row-icon { flex-direction: row; }
+  .service-num { writing-mode: horizontal-tb; }
+  .service-row-img { display: none; }
+}
+@media (max-width: 600px) {
+  .service-features { grid-template-columns: 1fr; }
+}

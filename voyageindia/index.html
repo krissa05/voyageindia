@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VoyageIndia — Luxury Journeys Crafted for the Discerning</title>
+    <meta
+      name="description"
+      content="Private tours, curated experiences & seamless travel across India and the world."
+    />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/home.css" />
+  </head>
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+  <!-- SplitType -->
+  <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+  <div id="scroll-progress"></div>
+  <body>
+    <!-- 🔥 LOADING SCREEN -->
+    <div id="loader">
+      <div class="loader-logo">Voyage<span>India</span></div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar"></div>
+      </div>
+    </div>
+    <!-- Navbar injected by components.js -->
+
+    <!-- ══════════ HERO ══════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <!-- Replace src with your own image -->
+        <img
+          src="https://images.unsplash.com/photo-1541362254971-29e9b6af8d05?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Udaipur Lake Palace"
+          id="hero-img"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-text">
+          <p class="section-label hero-label">
+            Est. 2012 &nbsp;·&nbsp; India's Finest
+          </p>
+          <h1 class="display-xl hero-headline">
+            Luxury Journeys,<br />
+            <em>Crafted for<br />the Discerning</em>
+          </h1>
+          <p class="body-lg hero-sub">
+            Private tours, curated experiences &amp; seamless<br />
+            travel across India and the world.
+          </p>
+          <div class="hero-btns">
+            <a href="pages/destinations.html" class="btn btn-primary">
+              Explore Destinations
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="pages/contact.html" class="btn btn-outline"
+              >Plan My Journey</a
+            >
+          </div>
+        </div>
+
+        <!-- Floating cards -->
+        <div class="hero-cards">
+          <div class="hero-card" style="--d: 0s">
+            <img
+              src="https://images.unsplash.com/photo-1548013146-72479768bada?w=400&q=80"
+              alt="Taj Mahal"
+            />
+            <div class="hero-card-info">
+              <span>Agra, India</span>
+              <strong>Taj Mahal Sunrise</strong>
+            </div>
+          </div>
+          <div class="hero-card" style="--d: 0.15s">
+            <img
+              src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=400&q=80"
+              alt="Kerala"
+            />
+            <div class="hero-card-info">
+              <span>Kerala, India</span>
+              <strong>Backwater Bliss</strong>
+            </div>
+          </div>
+          <div class="hero-card" style="--d: 0.3s">
+            <img
+              src="https://images.unsplash.com/photo-1654245363109-b873bb61b2fa?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Rajasthan"
+            />
+            <div class="hero-card-info">
+              <span>Rajasthan, India</span>
+              <strong>Desert Luxury</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="hero-scroll">
+        <span class="scroll-line"></span>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ══════════ STATS BAR ══════════ -->
+    <div class="stats-bar">
+      <div class="container">
+        <div class="stat-item">
+          <div class="stat-num" data-target="4.9" data-suffix="★">0</div>
+          <div class="stat-label">2,800+ Reviews</div>
+        </div>
+
+        <div class="stat-divider"></div>
+
+        <div class="stat-item">
+          <div class="stat-num" data-target="15000" data-suffix="+">0</div>
+          <div class="stat-label">Travellers Served</div>
+        </div>
+
+        <div class="stat-divider"></div>
+
+        <div class="stat-item">
+          <div class="stat-num" data-target="85" data-suffix="+">0</div>
+          <div class="stat-label">Destinations</div>
+        </div>
+
+        <div class="stat-divider"></div>
+
+        <div class="stat-item">
+          <div class="stat-num" data-target="12" data-suffix=" Yrs">0</div>
+          <div class="stat-label">Of Excellence</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════ ABOUT ══════════ -->
+    <section class="section about-home" id="about">
+      <div class="container about-grid">
+        <div class="about-images">
+          <div class="about-img-main reveal">
+            <img
+              src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=700&q=80"
+              alt="Luxury India Travel"
+            />
+          </div>
+          <div class="about-img-accent reveal reveal-delay-2">
+            <img
+              src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&q=80"
+              alt="Private Jet"
+            />
+            <div class="about-badge">
+              <span class="badge-num">12</span>
+              <span class="badge-txt">Years of<br />Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="section-label reveal">Our Story</p>
+          <h2 class="display-lg reveal reveal-delay-1">
+            Travel That Is<br /><em>Transformative,</em><br />Not Transactional
+          </h2>
+          <div class="gold-line reveal reveal-delay-2"></div>
+          <p class="body-lg reveal reveal-delay-2">
+            VoyageIndia was founded on a singular belief — that travel should be
+            an awakening. We craft private, immersive journeys across India and
+            the world, tailored to your pace, preferences, and passions.
+          </p>
+          <p
+            class="body-md reveal reveal-delay-3"
+            style="color: var(--softgrey); margin-top: 16px"
+          >
+            Every itinerary combines the intimacy of a private guide, the
+            comfort of hand-picked luxury accommodations, and the freedom to
+            experience destinations on your own terms.
+          </p>
+          <div class="about-features reveal reveal-delay-3">
+            <div class="about-feature">
+              <span class="feature-icon">✦</span>
+              <span>Bespoke Itineraries</span>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">✦</span>
+              <span>24/7 Concierge</span>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">✦</span>
+              <span>Handpicked Stays</span>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">✦</span>
+              <span>Private Transfers</span>
+            </div>
+          </div>
+          <a
+            href="pages/about.html"
+            class="btn btn-outline reveal reveal-delay-4"
+            style="margin-top: 36px"
+          >
+            Discover Our Story
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ SERVICES PREVIEW ══════════ -->
+    <section class="section services-home" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">What We Offer</p>
+          <h2 class="display-lg">Eight Ways We<br /><em>Serve You</em></h2>
+        </div>
+
+        <div class="services-grid">
+          <a
+            href="pages/services.html"
+            class="service-card card-hover reveal reveal-delay-1"
+          >
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+              >
+                <rect x="3" y="3" width="18" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <h3>Passport Assistance</h3>
+            <p>End-to-end passport application & renewal support</p>
+            <span class="card-arrow">→</span>
+          </a>
+
+          <a
+            href="pages/services.html"
+            class="service-card card-hover reveal reveal-delay-2"
+          >
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+              >
+                <path d="M22 16.5H2M5 8l-3 8.5M19 8l3 8.5M7 8h10M9 12h6" />
+                <circle cx="7" cy="19" r="1.5" />
+                <circle cx="17" cy="19" r="1.5" />
+              </svg>
+            </div>
+            <h3>Flight Tickets</h3>
+            <p>Domestic & international fares with best price guarantee</p>
+            <span class="card-arrow">→</span>
+          </a>
+
+          <a
+            href="pages/services.html"
+            class="service-card card-hover reveal reveal-delay-3"
+          >
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+              >
+                <path d="M3 6h18M3 12h18M3 18h18" />
+                <circle cx="12" cy="12" r="9" />
+              </svg>
+            </div>
+            <h3>Custom Tour Packages</h3>
+            <p>Bespoke itineraries crafted around your desires</p>
+            <span class="card-arrow">→</span>
+          </a>
+
+          <a
+            href="pages/services.html"
+            class="service-card card-hover reveal reveal-delay-4"
+          >
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+              >
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                <polyline points="9,22 9,12 15,12 15,22" />
+              </svg>
+            </div>
+            <h3>Hotel Bookings</h3>
+            <p>Handpicked luxury stays from boutique to 7-star</p>
+            <span class="card-arrow">→</span>
+          </a>
+
+          <a href="pages/services.html" class="service-card card-hover reveal">
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+              >
+                <rect x="1" y="3" width="15" height="13" rx="2" />
+                <path d="M16 8h4l3 3v5h-7V8z" />
+                <circle cx="5.5" cy="18.5" r="2.5" />
+                <circle cx="18.5" cy="18.5" r="2.5" />
+              </svg>
+            </div>
+            <h3>Car Rental</h3>
+            <p>Chauffeur-driven premium vehicles across India</p>
+            <span class="card-arrow">→</span>
+          </a>
+
+          <a
+            href="pages/services.html"
+            class="service-card card-hover reveal reveal-delay-1"
+          >
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+              >
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3>Visitor Visa</h3>
+            <p>Expert visa assistance for 100+ countries</p>
+            <span class="card-arrow">→</span>
+          </a>
+
+          <a
+            href="pages/services.html"
+            class="service-card card-hover reveal reveal-delay-2"
+          >
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+              >
+                <path
+                  d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064"
+                />
+                <circle cx="12" cy="12" r="9" />
+              </svg>
+            </div>
+            <h3>Overseas Insurance</h3>
+            <p>Comprehensive travel protection worldwide</p>
+            <span class="card-arrow">→</span>
+          </a>
+
+          <a
+            href="pages/services.html"
+            class="service-card card-hover reveal reveal-delay-3"
+          >
+            <div class="service-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.2"
+              >
+                <line x1="12" y1="1" x2="12" y2="23" />
+                <path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" />
+              </svg>
+            </div>
+            <h3>Forex Services</h3>
+            <p>Best exchange rates with zero hidden charges</p>
+            <span class="card-arrow">→</span>
+          </a>
+        </div>
+
+        <div class="services-cta reveal">
+          <a href="pages/services.html" class="btn btn-outline"
+            >View All Services</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ DESTINATIONS PREVIEW ══════════ -->
+    <section id="h-scroll" class="section destinations-home">
+      <div class="dest-header reveal container">
+        <div>
+          <p class="section-label">Our Destinations</p>
+          <h2 class="display-lg">
+            India's Most<br /><em>Extraordinary</em> Places
+          </h2>
+        </div>
+        <a href="pages/destinations.html" class="btn btn-outline reveal">
+          Explore All
+        </a>
+      </div>
+
+      <!-- 🔥 Horizontal Track -->
+      <div class="track">
+        <a href="pages/destinations.html" class="dest-card card-hover reveal">
+          <img
+            src="https://images.unsplash.com/photo-1548013146-72479768bada?w=900&q=80"
+          />
+          <div class="dest-card-body">
+            <span class="dest-tag">Uttar Pradesh</span>
+            <h3>Agra & the Taj</h3>
+            <p>Witness the world's greatest monument to love at sunrise</p>
+          </div>
+        </a>
+
+        <a href="pages/destinations.html" class="dest-card card-hover reveal">
+          <img
+            src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600&q=80"
+          />
+          <div class="dest-card-body">
+            <span class="dest-tag">Kerala</span>
+            <h3>Backwater Bliss</h3>
+            <p>Float through emerald waterways on a private houseboat</p>
+          </div>
+        </a>
+
+        <a href="pages/destinations.html" class="dest-card card-hover reveal">
+          <img
+            src="https://images.unsplash.com/photo-1654245363109-b873bb61b2fa?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          />
+          <div class="dest-card-body">
+            <span class="dest-tag">Rajasthan</span>
+            <h3>Desert Palaces</h3>
+            <p>Opulent forts and camel treks across the Thar</p>
+          </div>
+        </a>
+
+        <!-- 👉 Add more cards if needed -->
+      </div>
+    </section>
+
+    <!-- ══════════ FULL-WIDTH CTA ══════════ -->
+    <section class="cta-banner">
+      <img
+        src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1800&q=80"
+        alt="Himalayas"
+      />
+      <div class="cta-overlay"></div>
+      <div class="container cta-content reveal">
+        <p class="section-label">Start Your Journey</p>
+        <h2 class="display-lg">
+          Your Perfect Trip<br />Begins With <em>One Call</em>
+        </h2>
+        <p
+          class="body-lg"
+          style="
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 500px;
+            margin: 20px auto 36px;
+          "
+        >
+          Speak with a travel expert who will listen first, then craft an
+          experience you'll never forget.
+        </p>
+        <a href="pages/contact.html" class="btn btn-primary">Plan My Journey</a>
+      </div>
+    </section>
+
+    <!-- ══════════ TESTIMONIAL ══════════ -->
+    <section class="section testimonials">
+      <div class="container">
+        <p class="section-label reveal" style="justify-content: center">
+          Guest Stories
+        </p>
+        <h2
+          class="display-md reveal reveal-delay-1"
+          style="text-align: center; margin-bottom: 60px"
+        >
+          Words From Our<br /><em>Travellers</em>
+        </h2>
+
+        <div class="testimonial-grid">
+          <div class="testimonial-card reveal reveal-delay-1">
+            <div class="stars">★★★★★</div>
+            <p>
+              "The Rajasthan itinerary was flawlessly curated — every detail,
+              every hotel, every experience surpassed our expectations.
+              VoyageIndia turned a holiday into a memory for life."
+            </p>
+            <div class="testimonial-author">
+              <strong>Priya Mehta</strong>
+              <span>Mumbai, India</span>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-2">
+            <div class="stars">★★★★★</div>
+            <p>
+              "From visa processing to private airport transfers — everything
+              was handled seamlessly. I felt like royalty throughout the entire
+              trip. Truly a world-class service."
+            </p>
+            <div class="testimonial-author">
+              <strong>James Whitfield</strong>
+              <span>London, UK</span>
+            </div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-3">
+            <div class="stars">★★★★★</div>
+            <p>
+              "Our Kerala houseboat stay was the highlight of our honeymoon. The
+              VoyageIndia team anticipated every need before we even thought of
+              it. Remarkable."
+            </p>
+            <div class="testimonial-author">
+              <strong>Ananya &amp; Rohan Sharma</strong>
+              <span>Bangalore, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer injected by components.js -->
+    <script src="js/components.js"></script>
+    <script src="js/global.js"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <!-- ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- ✅ ADD LENIS HERE -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+
+    <!-- SplitType -->
+    <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+
+    <!-- Your JS -->
+    <script src="js/home.js"></script>
+  </body>
+</html>

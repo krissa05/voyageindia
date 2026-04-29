@@ -1,0 +1,180 @@
+/* =============================================
+   VoyageIndia — PREMIUM DESTINATIONS (FIXED)
+   ============================================= */
+
+/* ── Filter Bar (NON-STICKY CLEAN) ── */
+.dest-filter-bar {
+  background: var(--navy-light);
+  border-bottom: 1px solid rgba(201, 168, 76, 0.1);
+  position: relative;
+  z-index: 2;
+}
+
+/* Tabs */
+.filter-tabs {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.filter-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-tab {
+  padding: 18px 28px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--softgrey);
+  border-bottom: 2px solid transparent;
+  transition: all 0.25s ease;
+}
+
+.filter-tab:hover {
+  color: var(--white);
+}
+
+.filter-tab.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+
+/* ── GRID (FIXED BUG HERE) ── */
+.dest-masonry {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+  /* ❌ REMOVED grid-auto-rows */
+}
+
+/* ── CARD ── */
+.dest-item {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+
+  /* PREMIUM shadow */
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+
+  /* smooth hover */
+  transition: transform 0.4s ease;
+}
+
+.dest-item:hover {
+  transform: translateY(-6px);
+}
+
+/* IMAGE (CONTROL HEIGHT HERE) */
+.dest-item {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+
+  aspect-ratio: 4 / 5; /* 🔥 MOVE HERE */
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease;
+}
+
+.dest-item:hover img {
+  transform: scale(1.08);
+}
+
+/* ── OVERLAY (CLEAN PREMIUM) ── */
+.dest-item-body {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  z-index: 2;
+
+  padding: 28px;
+
+  background: linear-gradient(
+    to top,
+    rgba(10, 15, 44, 0.98) 0%,
+    rgba(10, 15, 44, 0.7) 50%,
+    transparent 100%
+  );
+
+  backdrop-filter: blur(6px); /* premium glass effect */
+
+  transition: all 0.4s ease;
+}
+
+/* Meta */
+.dest-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.dest-tag {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+}
+
+.dest-duration {
+  font-size: 10px;
+  color: var(--softgrey);
+}
+
+/* Title */
+.dest-item-body h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+
+/* Description */
+.dest-item-body p {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+
+  opacity: 0;
+  transform: translateY(10px);
+
+  transition: all 0.3s ease;
+}
+
+.dest-item:hover p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Button */
+.dest-btn {
+  margin-top: 12px;
+
+  opacity: 0;
+  transform: translateY(10px);
+
+  transition: all 0.3s ease;
+}
+
+.dest-item:hover .dest-btn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hidden */
+.dest-item.hidden {
+  display: none;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .dest-masonry {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .dest-masonry {
+    grid-template-columns: 1fr;
+  }
+}

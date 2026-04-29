@@ -1,0 +1,130 @@
+/* =============================================
+   VoyageIndia — About Page Styles
+   ============================================= */
+
+/* Mission */
+.mission-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.mission-quote {
+  border-left: 2px solid var(--gold);
+  padding: 40px 40px;
+  background: var(--navy-light);
+  border-radius: 0 8px 8px 0;
+}
+
+.mission-quote blockquote {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.5vw, 32px);
+  font-weight: 300;
+  font-style: italic;
+  color: var(--white);
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.mission-quote cite {
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* Values */
+.about-values { background: var(--navy-mid); }
+
+.values-header { margin-bottom: 60px; }
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: rgba(201,168,76,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.value-card {
+  background: var(--navy-light);
+  padding: 48px 32px;
+  position: relative;
+}
+.value-card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 2px;
+  height: 0;
+  background: var(--gold);
+  transition: height 0.5s var(--ease-smooth);
+}
+.value-card:hover::after { height: 100%; }
+
+.value-num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 48px;
+  font-weight: 300;
+  color: rgba(201,168,76,0.15);
+  line-height: 1;
+  margin-bottom: 16px;
+}
+.value-card h3 {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--white);
+  margin-bottom: 12px;
+}
+.value-card p {
+  font-size: 14px;
+  color: var(--softgrey);
+  line-height: 1.7;
+}
+
+/* Team */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.team-card { text-align: center; }
+
+.team-img {
+  width: 160px; height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 20px;
+  border: 3px solid rgba(201,168,76,0.2);
+}
+.team-img img { width: 100%; height: 100%; object-fit: cover; }
+
+.team-card h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--white);
+}
+.team-card span {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin: 6px 0 14px;
+}
+.team-card p { font-size: 14px; color: var(--softgrey); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .mission-grid { grid-template-columns: 1fr; gap: 40px; }
+  .values-grid { grid-template-columns: 1fr 1fr; }
+  .team-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+}
+@media (max-width: 600px) {
+  .values-grid { grid-template-columns: 1fr; }
+}

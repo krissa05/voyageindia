@@ -1,0 +1,381 @@
+/* =============================================
+   VoyageIndia — Home Page Styles
+   ============================================= */
+
+/* ── Hero ── */
+.hero {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background: linear-gradient(
+    to right,
+    rgba(10, 15, 44, 0.85) 0%,
+    rgba(10, 15, 44, 0.4) 40%,
+    rgba(10, 15, 44, 0.1) 100%
+  );
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.06);
+  animation: heroZoom 14s ease-out forwards;
+}
+@keyframes heroZoom {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(10, 15, 44, 0.9) 0%,
+    rgba(10, 15, 44, 0.55) 60%,
+    rgba(10, 15, 44, 0.35) 100%
+  );
+}
+.hero h1 {
+  font-family: var(--font-display);
+  line-height: 1.15;
+  padding-bottom: 12px;
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding-top: 120px;
+  padding-bottom: 80px;
+  width: 100%;
+}
+
+/* Text side */
+.hero-text {
+  flex: 1;
+  max-width: 640px;
+}
+
+.hero-headline {
+  margin: 12px 0 20px;
+  overflow: hidden;
+  display: block;
+}
+
+.hero-headline .char {
+  display: inline-block;
+}
+
+/* Floating cards */
+.hero-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hero-card {
+  width: 220px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(201, 168, 76, 0.18);
+  background: rgba(10, 15, 44, 0.6);
+  backdrop-filter: blur(12px);
+  animation: floatCard 4s ease-in-out infinite;
+  animation-delay: var(--d);
+}
+
+@keyframes floatCard {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.hero-card img {
+  height: 120px;
+  object-fit: cover;
+}
+
+.hero-card-info {
+  padding: 10px 14px;
+}
+.hero-card-info span {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.hero-card-info strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 15px;
+  color: var(--white);
+  margin-top: 2px;
+}
+
+/* Scroll indicator */
+.hero-scroll {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--softgrey);
+  z-index: 1;
+}
+
+.scroll-line {
+  display: block;
+  width: 1px;
+  height: 48px;
+  background: linear-gradient(to bottom, transparent, var(--gold));
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+
+@keyframes scrollPulse {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scaleY(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleY(1.2);
+  }
+}
+
+/* ── About ── */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-images {
+  position: relative;
+  min-height: 480px;
+}
+.about-img-main {
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  position: relative;
+  z-index: 1;
+}
+.about-img-main img {
+  height: 100%;
+}
+
+.about-img-accent {
+  display: none;
+}
+
+.about-badge {
+  position: absolute;
+  bottom: 24px;
+  left: -20px;
+  width: 100px;
+  height: 100px;
+  background: var(--gold);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(201, 168, 76, 0.35);
+  z-index: 2;
+}
+.badge-num {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--navy);
+}
+.badge-txt {
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+/* ── Services ── */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+}
+
+.service-card {
+  background: var(--navy-light);
+  padding: 36px 28px;
+}
+
+/* DESTINATIONS */
+.dest-grid {
+  display: none;
+}
+
+/* Base Card (ONLY ONE DEFINITION) */
+.dest-card {
+  position: relative;
+  width: 340px;
+  height: 420px;
+
+  border-radius: 14px;
+  overflow: hidden;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  transition: transform 0.4s ease;
+}
+
+.dest-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Image */
+.dest-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: transform 0.6s var(--ease-smooth);
+}
+
+.dest-card:hover img {
+  transform: scale(1.06);
+}
+
+/* Overlay */
+.dest-card-body {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  padding: 24px;
+
+  background: linear-gradient(
+    to top,
+    rgba(10, 15, 44, 0.95) 0%,
+    rgba(10, 15, 44, 0.6) 50%,
+    transparent 100%
+  );
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 900px) {
+  .dest-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .dest-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Testimonials ── */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* ── Responsive ── */
+@media (max-width: 1100px) {
+  .hero-cards {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .dest-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Horizontal Scroll Section (STABLE + CENTERED) ── */
+
+#h-scroll {
+  position: relative;
+  overflow: hidden;
+  margin-top: 40px; /* ↓ reduced */
+  padding-top: 10px; /* ↓ reduced */
+}
+.dest-header {
+  margin-top: 10px;
+}
+.dest-header::before {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: var(--gold);
+  margin-bottom: 16px;
+}
+
+/* Title stays on top */
+#h-scroll .dest-header {
+  margin-bottom: 40px;
+}
+
+/* Track = horizontal strip */
+.track {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+
+  /* 🔥 THIS FIXES CENTERING + NO SHIFT */
+  padding-left: calc((100vw - 1020px) / 2);
+  padding-right: calc((100vw - 1020px) / 2);
+}
+
+/* Cards inside scroll */
+.track .dest-card {
+  min-width: 340px;
+  height: 420px;
+  flex-shrink: 0;
+}
